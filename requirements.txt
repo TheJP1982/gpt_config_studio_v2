@@ -1,0 +1,7 @@
+streamlit
+openai==1.*
+pypdf
+python-docx
+pillow
+scikit-learn
+tiktoken
